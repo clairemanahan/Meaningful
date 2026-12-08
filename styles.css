@@ -2,6 +2,7 @@ html, body {
     width:100%;
     margin:0;
     overflow:hidden;
+    background-color: black;
 }
 @font-face {
     font-family: Gothic;
@@ -12,15 +13,19 @@ html, body {
     src: url(JMH.ttf);
 }
 
-#dirt {
+.scenes{
     position:absolute;
-    width:100%;
-    height:100%;
-    background-image: url('dirt.jpg');
-    background-size: cover;
+    width:100vw;
+    height:100vh;
     background-position: center;
-    z-index: 1;
     overflow: hidden;
+    background-size: cover;
+}
+
+#dirt {
+    background-image: url('dirt.jpg');
+    z-index: 1;
+    left: 0vw;
 }
 #skeleton {
     position:absolute;
@@ -34,7 +39,7 @@ html, body {
     transform: translate(-50%, -50%);
     z-index: 2;
     overflow: hidden;
-    opacity: 100;
+    opacity: 1;
 }
 #directionsBox {
     position:absolute;
@@ -73,4 +78,328 @@ html, body {
     z-index: 4;
     opacity: 1;
     pointer-events: none;
+}
+
+#continue{
+    position:absolute;
+    top: 70%;
+    left: 73%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    width: 85px;
+    height: 68px;
+    background-color: antiquewhite;
+    border-color: black;
+    font-family: JMH;
+    font-size: 12px;
+}
+
+#gate {
+    background-image: url(Images/Gate.jpg);
+    background-size: cover;
+    z-index: 1;
+    left: -100vw;
+}
+#shrooms {
+    background-image: url(Images/Shroom-Forest.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#angels {
+    background-image: url(Images/Angels.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#graveyard {
+    background-image: url(Images/Graveyard.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#willows {
+    background-image: url(Images/Willows.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#fountain {
+    background-image: url(Images/Fountain.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#farm {
+    background-image: url(Images/Farm.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+#bridge {
+    background-image: url(Images/Bridge.jpg);
+    z-index: 1;
+    left: -100vw;
+}
+
+.owls{
+    position:absolute;
+    transform:translate(-50%,-50%);
+}
+/* .owls:hover{
+    background-color: blueviolet;
+} */
+#gate-owl{
+    width: 150px;
+    height:200px;
+    background-image:url(Images/gate-owl.png);
+    background-size: cover;
+    left:75%;
+    top:15%;
+}
+#shrooms-owl{
+    width:75px;
+    height:65px;
+    background-image:url(Images/shroom-owl.png);
+    background-size: cover;
+    left:87%;
+    top:25%;
+}
+#angels-owl{
+    width:100px;
+    height:150px;
+    background-image:url(Images/angels-owl.png);
+    background-size: cover;
+    left:60%;
+    top:85%;
+}
+#graveyard-owl{
+    width:65px;
+    height:75px;
+    background-image:url(Images/graveyard-owl.png);
+    background-size: cover;
+    left:30%;
+    top:25%;
+}
+#willows-owl{
+    width:100px;
+    height:105px;
+    background-image:url(Images/willows-owl.png);
+    background-size: cover;
+    left:60%;
+    top:80%;
+}
+#fountain-owl{
+    width:60px;
+    height:90px;
+   background-image:url(Images/fountain-owl.png);
+    background-size: cover;
+    left:16%;
+    top:55%;
+}
+#farm-owl{
+    width:50px;
+    height:50px;
+    background-image:url(Images/farm-owl.png);
+    background-size: cover;
+    left:60%;
+    top:73%;
+}
+#bridge-owl{
+    width:40px;
+    height:40px;
+    background-image:url(Images/bridge-owl.png);
+    background-size: cover;
+    left:73%;
+    top:42%;
+}
+
+
+.quotes{
+    position:absolute;
+    transform:translate(-50%,-50%);
+    pointer-events: none;
+    opacity: 0;
+    z-index: 5;
+    text-align: center;
+    font-family: JMH;
+    font-size: 12px;
+}
+#gate-quote{
+    width:250px;
+    height:50px;
+    background-color: antiquewhite;
+    left:20%;
+    top:20%;
+    
+}
+#shrooms-quote{
+    width:150px;
+    height:85px;
+    background-color: antiquewhite;
+    left:75%;
+    top:15%;
+}
+#angels-quote{
+    width: 150px;;
+    height:90px;
+    background-color: antiquewhite;
+    left:72%;
+    top:83%;
+}
+#graveyard-quote{
+    width:150px;
+    height:65px;
+    background-color: antiquewhite;
+    left:42%;
+    top:20%;
+}
+#willows-quote{
+    width:170px;
+    height:65px;
+    background-color: antiquewhite;
+    left:75%;
+    top:70%;
+}
+#fountain-quote{
+    width:125px;
+    height:50px;
+    background-color: antiquewhite;
+    left:25%;
+    top:50%;
+}
+#farm-quote{
+    width:120px;
+    height:65px;
+    background-color: antiquewhite;
+    left:50%;
+    top:60%;
+}
+#bridge-quote{
+    width:215px;
+    height:25px;
+    background-color: antiquewhite;
+    left:87%;
+    top:37%;
+}
+
+
+.signs{
+    position: absolute;
+    transform: translate(-50%,-50%);
+}
+#shrooms-sign1{
+    width:75px;
+    height:75px;
+    background-image:url(Images/shrooms-sign1.png);
+    background-size: cover;
+    left:75%;
+    top:70%; 
+}
+#shrooms-sign2{
+    width:100px;
+    height:100px;
+    background-image:url(Images/shrooms-sign2.png);
+    background-size: cover;
+    left:37%;
+    top:83%; 
+}
+#angels-sign1{
+    width:50px;
+    height:100px;
+    background-image:url(Images/angels-sign1.png);
+    background-size: cover;
+    left:70%;
+    top:57%; 
+}
+#angels-sign2{
+    width:50px;
+    height:50px;
+    background-image:url(Images/angels-sign2.png);
+    background-size: cover;
+    left:45%;
+    top:68%; 
+}
+#graveyard-sign1{
+    width:100px;
+    height:300px;
+    background-image:url(Images/graveyard-sign1.png);
+    background-size: cover;
+    left:70%;
+    top:37%; 
+}
+#graveyard-sign2{
+    width: 75px;
+    height:75px;
+    background-image:url(Images/graveyard-sign2.png);
+    background-size: cover;
+    left:30%;
+    top:73%; 
+}
+#willows-sign1{
+    width:250px;
+    height:125px;
+    background-image:url(Images/willows-sign1.png);
+    background-size: cover;
+    left:80%;
+    top:93%; 
+}
+#willows-sign2{
+    width:100px;
+    height:300px;
+    background-image:url(Images/willows-sign2.png);
+    background-size: cover;
+    left:10%;
+    top:62%; 
+}
+#fountain-sign1{
+    width:40px;
+    height:40px;
+    background-image:url(Images/fountain-sign1.png);
+    background-size: cover;
+    left:42%;
+    top:40%; 
+}
+#fountain-sign2{
+    width:40px;
+    height:40px;
+    background-image:url(Images/fountain-sign2.png);
+    background-size: cover;
+    left:71%;
+    top:40%; 
+}
+#farm-sign1{
+    width:75px;
+    height:150px;
+    background-image:url(Images/farm-sign1.png);
+    background-size: cover;
+    left:20%;
+    top:88%; 
+}
+#farm-sign2{
+    width:75px;
+    height:150px;
+    background-image:url(Images/farm-sign2.png);
+    background-size: cover;
+    left:80%;
+    top:84%; 
+}
+#bridge-sign1{
+    width:50px;
+    height:100px;
+    background-image:url(Images/bridge-sign1.png);
+    background-size: cover;
+    left:10%;
+    top:81%; 
+}
+#bridge-sign2{
+    width:250px;
+    height:250px;
+    background-image:url(Images/bridge-sign2.png);
+    background-size: cover;
+    left:65%;
+    top:85%; 
+}
+
+
+
+
+.transition{
+    background-color: white;
+    left: 100vw;
+    transition: opacity 3s ease-in-out;
 }
